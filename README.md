@@ -2,7 +2,7 @@
 
 A documented incident tracker monitoring financial repression against African civil society. AFTT documents how states and public authorities use or abuse financial infrastructure to restrict civic space and suppress dissent through measures such as arbitrary account freezes, foreign funding restrictions, mandatory state banking, and the politicised or selective use of AML/CFT regulations.
 
-**Structure:** AFTT is a tracker, not a scored index. Each entry is a discrete, sourced incident with its own status. AFTT does not aggregate incidents into a single ranking or country score.
+**Structure:** AFTT is a tracker, not a scored index. Each entry is a discrete, sourced incident with its own status. Assigned a status category are Active, Partially Resolved, Under Investigation, Positive Reform, Proposed, Historical, or Allegations Unconfirmed, alongside detailed status information. Entries backed by only one source are flagged so readers can assess the strength of the available evidence. AFTT does not aggregate incidents into a single ranking or country score.
 
 A country with no entry means that no incident has yet been documented and verified in the tracker. It does **not** mean that financial repression has not occurred in that country.
 
