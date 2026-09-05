@@ -6,6 +6,8 @@ A documented incident tracker monitoring financial repression against African ci
 
 A country with no entry means that no incident has yet been documented and verified in the tracker. It does **not** mean that financial repression has not occurred in that country.
 
+* [**Visit the live, interactive tracker on the web**](https://aftt.hakifedha.org/)
+
 ---
 
 > ⚠️ **Project Status: Work in Progress**
